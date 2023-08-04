@@ -13,7 +13,7 @@ Welcome to NotAirbnb wiki!
 <!-- `<insert database schema design here>` -->
 <!--!!END_ADD -->
 
-## AirBnb Store Shape:
+## NotAirBnb Store Shape:
 
 ```js
 store = {
@@ -84,7 +84,7 @@ store = {
 
 
 
-## API Documentation
+## NotAirBnB API Documentation:
 
 ## USER AUTHENTICATION/AUTHORIZATION
 
